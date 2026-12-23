@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>2027 Revelado · abrir o meu ano</title>
+<link rel="icon" href="img/verso.webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,700;1,500&family=Cinzel:wght@700;900&display=swap">
+<style>
+*{box-sizing:border-box;margin:0}
+html{scrollbar-width:none}html::-webkit-scrollbar{display:none}
+html,body{height:100%}body{overflow:hidden}body[data-aberto]{overflow:hidden auto;height:auto;display:flow-root}
+html,body{background:#0b0907;color:#f3e3bc;font-family:Alegreya,Georgia,serif;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+#cena{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}[data-aberto] #cena{touch-action:pan-y}
+#ano{position:relative;z-index:10;margin-top:100vh;min-height:100vh;background:#0b0907;user-select:text;-webkit-user-select:text}body:not([data-aberto]) #ano{visibility:hidden}
+.hud{position:fixed;left:0;right:0;pointer-events:none;display:flex;justify-content:center;align-items:center;gap:14px;padding:0 24px;transition:opacity .35s}
+#topo{top:max(12px,env(safe-area-inset-top));flex-direction:column;gap:0;opacity:.001;will-change:opacity}
+#topo::before{content:"";position:absolute;inset:-60px calc(50% - 300px) -30px;background:radial-gradient(closest-side,rgba(6,3,2,.92),rgba(6,3,2,.6) 55%,transparent)}
+#topo img{position:relative;height:clamp(58px,11.5vh,120px);width:auto;}
+#pe{bottom:max(12px,env(safe-area-inset-bottom));min-height:44px;opacity:.001;will-change:opacity}
+[data-fase=cartas] #pe{opacity:1}@media (max-aspect-ratio:4/5){[data-fase=cartas] #topo{opacity:1}}
+[data-perto] #topo,[data-perto] #pe{opacity:.001!important}[data-perto] #pe button{visibility:hidden}
+#dica{font-size:clamp(16px,1.5vw,21px);font-weight:500;text-shadow:0 2px 6px #000}
+/* os botões são peças 3D na cena: aqui fica só a área de clique, o teclado e o leitor de tela */
+button{pointer-events:auto;font:900 18px/1 Cinzel,Georgia,serif;color:transparent;background:none;border:0;padding:0 34px;cursor:pointer;height:56px;white-space:nowrap}
+button:focus-visible{outline:3px solid #ffc74a;outline-offset:5px;border-radius:12px}
+button[hidden]{display:none}
+#pe{gap:26px;bottom:max(8px,env(safe-area-inset-bottom))}#pe #todas,#pe #denovo{width:230px;height:60px;font-size:18px}#pe #completa{width:350px;height:62px;font-size:20px}
+#passo{position:fixed;right:max(22px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:3;visibility:hidden}#passo #ler{width:250px;height:56px;font-size:18px;padding:0 24px}[data-perto][data-aberto] #passo{visibility:visible}
+#dica{min-width:min(430px,94vw);height:50px;display:grid;place-content:center;text-align:center}
+#lista button{color:#f7e9c6;background:#2a231c;height:40px;padding:0 12px;font-size:15px}
+body:not([data-fase=cartas]) #pe button{visibility:hidden}
+#canto{position:fixed;right:max(12px,env(safe-area-inset-right));top:max(12px,env(safe-area-inset-top));display:flex;gap:8px;z-index:3}
+#canto{align-items:center;gap:22px;right:max(22px,env(safe-area-inset-right));top:max(18px,env(safe-area-inset-top))}#som{width:60px;height:60px;padding:0}#abrir{font-size:17px;height:52px}
+body:not([data-fase=mesa]) #abrir{visibility:hidden}body[data-fase=cartas] #canto{display:none}
+#fps{position:fixed;left:12px;top:12px;font:600 13px/1 ui-monospace,Consolas,monospace;background:#000;color:#7dff9b;padding:8px 10px;border-radius:4px}
+#carga{position:fixed;inset:0;display:grid;place-content:center;gap:18px;text-align:center;background:#0b0907;font-size:20px;transition:opacity .5s;z-index:20}
+#carga b{display:block;width:min(280px,60vw);height:4px;background:#2a231c;overflow:hidden}#carga i{display:block;height:100%;background:#d8a340;transform:scaleX(0);transform-origin:0 50%;transition:transform .2s}
+.pronto #carga{opacity:0;pointer-events:none}
+@media (max-width:700px){#topo img{height:72px}#canto{left:12px;justify-content:space-between;top:auto;bottom:max(12px,env(safe-area-inset-bottom))}body[data-fase=cartas] #canto{display:none}#pe{flex-wrap:wrap;gap:12px;padding:0 12px}#dica{min-width:0;width:100%;height:36px;font-size:15px}#pe #todas,#pe #denovo{width:160px;height:50px;font-size:14px}#pe #completa{width:190px;height:50px;font-size:12px;padding:0 14px}#passo{right:0;left:0;display:flex;justify-content:center;pointer-events:none}#passo #ler{width:220px;height:50px;font-size:15px}#abrir{font-size:15px;height:48px;padding:0 28px}#som{width:54px;height:54px}}
+#lista{position:fixed;left:8px;bottom:8px;display:flex;flex-wrap:wrap;gap:6px;width:min(560px,96vw);clip-path:inset(50%);height:1px;overflow:hidden;z-index:6}#lista:focus-within{clip-path:none;height:auto;background:#0b0907;padding:8px}
+</style>
+<link rel="stylesheet" href="ano/ano.css?v=1585b76342">
+</head>
+<body data-fase="carga">
+<canvas id="cena" aria-label="Mesa com o pacote do seu ano. Arraste o pacote até o portal ou use o botão Abrir sem arrastar."></canvas>
+<div class="hud" id="topo"><img src="img/letreiro.webp" alt="2027 Revelado"></div>
+<div class="hud" id="pe"><span id="dica" role="status"></span><button id="todas">Abrir todas</button><button id="denovo" hidden>Abrir de novo</button><button id="completa" hidden>Ver o ano inteiro</button></div>
+<div id="passo"><button id="ler">Ler este mês</button></div>
+<div id="canto"><button id="abrir">Abrir sem arrastar</button><button id="som" aria-pressed="true" data-icone="1" aria-label="Som ligado"></button></div>
+<div id="lista" aria-label="Os doze meses"></div>
+<div id="fps" hidden></div>
+<div id="carga"><span>Preparando o seu ano</span><b><i></i></b></div>
+<section id="ano" aria-label="O seu ano inteiro"></section>
+<script type="module" src="app.js?v=f0ba099d45"></script>
+<script type="module" src="ano/ano.js?v=c4764bc5b9"></script>
+</body>
+</html>

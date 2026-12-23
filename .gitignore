@@ -1,0 +1,9 @@
+__pycache__/
+montar.py
+site-novo/
+chave*
+.env*
+*.csv
+*.docx
+privado/
+*.log
