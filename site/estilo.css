@@ -177,7 +177,7 @@ section{position:relative;scroll-margin-top:1rem}
 .falas__intro{max-width:38rem;margin:0 auto .5rem;text-align:center;color:var(--texto)}
 .fala{display:flex;flex-direction:column;justify-content:space-between;padding:1.25rem 1.25rem .8rem;border-radius:4px;background:linear-gradient(160deg,#f9edd2,#ecd7ac);color:var(--tinta);box-shadow:0 14px 34px rgba(0,0,0,.55),inset 0 0 0 1px #c9974a,inset 0 0 34px rgba(150,95,30,.22)}
 .fala blockquote{font-size:1.0625rem;line-height:1.5}
-.fala blockquote::before{content:"“"}.fala blockquote::after{content:"”"}
+.fala__antes{margin:0 0 .7rem;font-size:.9375rem;line-height:1.45;color:#5d4020}.fala blockquote::before{content:"“"}.fala blockquote::after{content:"”"}
 .fala figcaption{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.8rem;border-top:1px solid rgba(138,90,30,.4);font-size:.9375rem;color:#5d4020}
 .fala button{min-height:2.9rem;padding:0 .2rem;border:0;background:none;color:#8a1418;font-weight:650;text-decoration:underline;text-underline-offset:.22em;cursor:pointer}
 .fala button:focus-visible{outline-color:#8a1418}
