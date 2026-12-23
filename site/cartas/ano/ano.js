@@ -1,17 +1,8 @@
 // O ano inteiro, abaixo da mesa das cartas. Enche <section id="ano"> sozinho; não depende de main.js.
-// Sem chave no endereço, mostra a versão pública (ano.html). Com #k=CHAVE, decifra ano.enc e mostra a leitura completa.
+// Mostra a leitura completa (ano.json), com o texto aberto.
 const casa = new URL("./", import.meta.url).href, el = document.getElementById("ano");
 const CALMO = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const pega = async (n) => { const r = await fetch(casa + n, { cache: "no-cache" }); if (!r.ok) throw new Error(n + " " + r.status); return r; };
-
-async function completa() {
-  const k = /[#&]k=([\w-]{43})/.exec(location.hash)?.[1]; if (!k || !crypto.subtle) return null;
-  try {
-    const chave = await crypto.subtle.importKey("raw", Uint8Array.from(atob(k.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0)), "AES-GCM", false, ["decrypt"]);
-    const b = new Uint8Array(await (await pega("ano.enc")).arrayBuffer()), claro = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b.slice(0, 12) }, chave, b.slice(12));
-    return await new Response(new Blob([claro]).stream().pipeThrough(new DecompressionStream("gzip"))).json();
-  } catch (e) { console.warn("A chave não abriu a leitura completa.", e); return null; }
-}
 
 function vai(d) {
   if (d === "topo") { (document.scrollingElement || document.documentElement).scrollTo({ top: 0, behavior: CALMO ? "auto" : "smooth" }); return; }
@@ -20,18 +11,15 @@ function vai(d) {
   const longe = Math.abs(a.getBoundingClientRect().top) > innerHeight * 3;
   a.scrollIntoView({ behavior: CALMO || longe ? "auto" : "smooth", block: "start" });
 }
-const mostra = () => el.dataset.modo === "completa" && ($(".ver").textContent = el.classList.toggle("claro") ? "Esconder o texto" : "Mostrar o texto");
 const $ = (s) => el.querySelector(s), $$ = (s) => [...el.querySelectorAll(s)];
 
 const pronto = (async () => {
-  const d = await completa(), h = d ? d.html : await (await pega("ano.html")).text();
-  el.dataset.modo = d ? "completa" : "publica"; el.innerHTML = h.replaceAll("{B}", casa);
-  if (d) { // cada roda vira imagem só quando chega perto da tela
+  const d = await (await pega("ano.json")).json();
+  el.dataset.modo = "completa"; el.classList.add("claro"); el.innerHTML = d.html.replaceAll("{B}", casa);
+  { // cada roda vira imagem só quando chega perto da tela
     const url = {}, faz = (n) => (url[n] ||= URL.createObjectURL(new Blob([d.rodas[n].replace("{E}", d.estilo)], { type: "image/svg+xml" })));
     const o = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { o.unobserve(e.target); e.target.src = faz(e.target.dataset.roda); } }), { rootMargin: "900px" });
     $$("[data-roda]").forEach((i) => o.observe(i));
-    $(".ver").addEventListener("click", mostra);
-    addEventListener("keydown", (e) => { if ((e.key === "t" || e.key === "T") && !e.ctrlKey && !e.metaKey && !e.altKey) mostra(); });
   }
   $$("a[data-vai]").forEach((a) => { a.tabIndex = 0; a.setAttribute("role", "link"); });
   el.addEventListener("click", (e) => {
