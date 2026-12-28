@@ -94,8 +94,10 @@
   var hora = new Intl.DateTimeFormat("pt-BR", { timeZone: "America/Sao_Paulo", day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" });
   function mensagem() {
     var p = {}; hora.formatToParts(agora()).forEach(function (x) { p[x.type] = x.value; });
-    var l = [C.pedido.mensagem, "", "Pedido " + codigo() + " · " + p.day + "/" + p.month + " às " + p.hour + ":" + p.minute];
-    var u = Object.keys(UTM); if (u.length) l.push("Ref.: " + u.map(function (k) { return UTM[k]; }).join(" / "));
+    // O código base fica na sessão. A origem acompanha o anúncio atual, sem expor as UTMs no pedido.
+    var ad = /^AD\d{2,3}$/i.test(UTM.utm_content || "") ? "-" + UTM.utm_content.toUpperCase() : "";
+    var l = [C.pedido.mensagem, "", "Pedido " + codigo() + ad + " · " + p.day + "/" + p.month + " às " + p.hour + ":" + p.minute];
+    var u = Object.keys(UTM); if (!ad && u.length) l.push("Ref.: " + u.map(function (k) { return UTM[k]; }).join(" / "));
     return l.join("\n");
   }
   function whats(t) { return "https://wa.me/" + C.whatsapp.numero + (t ? "?text=" + encodeURIComponent(t) : ""); }
