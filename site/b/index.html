@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 Revelado · A leitura do seu ano, mês a mês, com Yuri dos Anjos</title>
+<meta name="description" content="Eu leio o seu mapa mês a mês e marco no seu calendário de 2027 os períodos mais favoráveis pra agir e os que pedem cuidado. Pedidos até 31/12/2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#C30A1A">
+<meta name="color-scheme" content="only light">
+<link rel="canonical" href="https://yuridosanjos.com.br/2027-revelado/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="2027 Revelado">
+<meta property="og:title" content="2027 Revelado · A leitura do seu ano, mês a mês">
+<meta property="og:description" content="Os períodos mais favoráveis pra agir e os que pedem cuidado, marcados no seu calendário. Pedidos até 31/12/2026.">
+<meta property="og:url" content="https://yuridosanjos.com.br/2027-revelado/b/">
+<meta property="og:image" content="https://yuridosanjos.com.br/2027-revelado/assets/link-2027-vermelho.jpg">
+<link rel="icon" href="../assets/icone-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="../assets/icone-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="../assets/icone-180.png">
+<link rel="preload" as="font" type="font/woff2" href="assets/titulo.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/public.woff2" crossorigin>
+<style>
+@font-face{font-family:Titulo;src:url(assets/titulo.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:Publica;src:url(assets/public.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Titulo reserva";src:local("Georgia Bold"),local("Georgia-Bold"),local("Noto Serif Bold");font-weight:700 900;size-adjust:101%;ascent-override:124%;descent-override:42%;line-gap-override:0%}
+@font-face{font-family:"Publica reserva";src:local("Arial"),local("Roboto"),local("Helvetica Neue");size-adjust:103%;ascent-override:92%;descent-override:22%;line-gap-override:0%}
+:root{
+  --noite:#200306;--verm:#C30A1A;--ouro:#FFCE36;--leite:#FFF7E8;--creme:#FFF5DF;--creme2:#FBE8C3;--papel:#FFFBF1;--tinta:#331011;
+  --f:#1F7A48;--a:#E9A800;--c:#CB2A2A;   /* favorável, atenção, cautela */
+  --apoio:#66403A;--linha:#E3CBA0;--realce:#B00D1B;
+  --titulo:Titulo,"Titulo reserva",Georgia,serif;--texto:Publica,"Publica reserva",system-ui,sans-serif;
+  --lado:clamp(18px,5.2vw,32px);--z1:var(--fz,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scrollbar-width:none;background:var(--noite);scroll-padding-top:84px}
+html::-webkit-scrollbar{display:none}
+body{color:var(--tinta);background:var(--creme);font:450 1.0625rem/1.5 var(--texto);-webkit-font-smoothing:antialiased;overflow-wrap:break-word}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none}
+a{color:inherit;text-underline-offset:.18em}
+b,strong{font-weight:750}
+em{font-style:normal;color:var(--realce)}
+h1,h2,h3{font-family:var(--titulo);font-weight:800;text-wrap:balance}
+h1,h2{line-height:1.02;letter-spacing:-.04em}
+h2{font-size:min(clamp(2.125rem,1.5rem + 2.7vw,3.375rem),13vw)}
+h2 em{display:inline-block}
+h3{font-size:1.4375rem;line-height:1.14;letter-spacing:-.022em}
+
+:focus-visible{outline:3px solid var(--realce);outline-offset:3px;border-radius:4px}
+.pular{position:absolute;left:8px;top:0;transform:translateY(-110%);z-index:9;padding:14px 18px;background:var(--ouro);color:#290900;font-weight:700}
+.pular:focus{top:8px;transform:none}
+.caixa{container:caixa/inline-size;width:100%;max-width:1120px;margin:0 auto;padding-inline:max(var(--lado),env(safe-area-inset-left)) max(var(--lado),env(safe-area-inset-right))}
+section{padding-block:clamp(88px,11.5vw,148px)}
+.creme2{background:var(--creme2);--linha:#D9B981}
+.escura{--apoio:#F0D6C0;--linha:#FFCE363D;--realce:var(--ouro);color:var(--leite);background:radial-gradient(ellipse 90% 60% at 50% 38%,#7A1019,#40070C 58%,var(--noite) 100%)}
+.nota{font-size:.875rem;line-height:1.45;color:var(--apoio)}
+.abre{margin-top:18px;max-width:36em;font-size:1.125rem}
+
+/* faixa do prazo: fica à vista a página inteira */
+.aviso{position:sticky;top:0;z-index:5;background:var(--verm);color:#fff;box-shadow:0 2px 12px #2F000470}
+.aviso .caixa{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:70px;padding-block:8px}
+.aviso .fim{display:grid;gap:6px;justify-items:start;font-weight:750;font-size:min(.9375rem,3.75vw);line-height:1.15}
+.aviso .dia{padding:.2em .6em .24em;background:var(--ouro);color:#270404;font-weight:800;font-size:min(.9375rem,3.8vw);line-height:1.15;letter-spacing:.02em;text-transform:uppercase;transform:skew(-6deg);white-space:nowrap}
+.relogio{display:flex;gap:5px;flex:none;visibility:hidden}
+.js .relogio{visibility:visible}
+.relogio span{display:grid;justify-items:center;min-width:min(3.25rem,13.4vw);padding:5px 4px 4px;border-radius:5px;background:#270404}
+.relogio b{color:var(--ouro);font-weight:800;font-size:min(1.8125rem,7.5vw);line-height:1;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.relogio small{margin-top:3px;font-size:min(.6875rem,2.9vw);line-height:1.1;font-weight:650;color:#FFE5BB}
+.aviso .so{flex:1;text-align:center;font-weight:750}
+
+/* compra: parcela, Pix, botão e orientação andam sempre juntos */
+.preco{line-height:1.1}
+.preco .vez{font-weight:750;font-size:calc(1.25rem*var(--z1))}
+.preco strong{display:inline-block;font-weight:800;font-size:calc(min(3.5rem,13.4vw)*var(--z1));line-height:1;letter-spacing:-.055em;white-space:nowrap}
+.preco small{display:block;margin-top:7px;font-size:.9375rem;line-height:1.35;color:var(--apoio)}
+.preco small span{white-space:nowrap}
+.prazo{margin-top:12px;font-weight:700;line-height:1.35;color:var(--realce)}
+.botao{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;min-height:60px;margin-top:18px;padding:13px 12px;border-radius:9px;background:linear-gradient(#FFDB47,#FFC516);box-shadow:0 4px 0 #BD7000,0 10px 22px #30000440;color:#290900;font-weight:800;font-size:1.1875rem;line-height:1.2;letter-spacing:-.015em;text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.botao:hover{background:#FFE06A}
+.botao:active{box-shadow:0 1px 0 #BD7000;transform:translateY(3px)}
+.botao svg{flex:none;width:1.4em;height:1.4em;fill:currentColor}
+.instrucao{max-width:460px;margin-top:16px;font-size:.9375rem;line-height:1.4;color:var(--apoio)}
+
+/* 1 · topo */
+.topo{padding-block:20px 60px;background:radial-gradient(ellipse 120% 62% at 50% 44%,#A62217,#51070D 54%,#220305 92%);text-align:center}
+.assinatura{display:flex;align-items:center;justify-content:center;gap:9px;font-size:min(.8125rem,3.3vw);line-height:1.3;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:#FFE5BB}
+.assinatura b{color:var(--ouro)}
+.assinatura i{width:6px;height:6px;background:var(--ouro);transform:rotate(45deg)}
+.topo h1{margin-top:10px;font-size:calc(clamp(2.375rem,11.9vw,4rem)*var(--z1));line-height:.98}
+.topo h1 em{white-space:nowrap}
+.topo .sub{max-width:25em;margin:11px auto 0;font-size:1.0625rem;line-height:1.36;text-wrap:balance}
+.leque{position:relative;isolation:isolate;aspect-ratio:1.42;width:clamp(190px,33svh,300px);margin:8px auto 0}
+.leque>*{position:absolute;overflow:hidden;border:1px solid #E3A950;background:#440506;box-shadow:0 8px 24px #24000099}
+.leque .c{height:74%;aspect-ratio:2/3;border-radius:6%/4%;top:12%;transform-origin:center 85%;background:#440506}
+.leque img{width:100%;height:100%;object-fit:cover}
+.leque .c1{left:9%;top:17%;transform:rotate(-22deg)}.leque .c4{right:9%;top:17%;transform:rotate(22deg)}
+.leque .c2{left:21%;transform:rotate(-11deg)}.leque .c3{right:21%;transform:rotate(11deg)}
+.leque .tel{height:98%;aspect-ratio:390/800;left:50%;top:1%;transform:translateX(-50%);border-radius:11%/5.4%;outline:2px solid #2B0802;background:#140306}
+.topo .selo{margin-top:9px;font-size:min(.8125rem,3.2vw);line-height:1.3;font-weight:750;letter-spacing:.05em;text-transform:uppercase;color:#FFE6BD}
+.topo .selo b{color:var(--ouro);padding:0 .2em}
+.topo .comprar{margin-top:12px}
+.topo .botao{margin:14px auto 0}
+.topo .instrucao{margin:15px auto 0;text-wrap:balance}
+.topo .fora{padding-block:44px 56px;max-width:36em;margin:0 auto}
+
+/* 2 · a folha do ano */
+.amostra{display:grid;gap:36px}
+.ano{border:1px solid var(--linha);border-top:6px solid var(--verm);border-radius:4px;background:var(--papel);padding:16px 14px 14px;box-shadow:0 14px 34px #5B240018}
+.ano-t{display:flex;justify-content:space-between;align-items:baseline;gap:8px 14px;flex-wrap:wrap}
+.ano-t b{font:800 1.5rem/1.1 var(--titulo);letter-spacing:-.025em}
+.legenda{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.8125rem;line-height:1.35;font-weight:600}
+.legenda li{display:flex;align-items:center;gap:5px}
+.legenda i{width:11px;height:11px;border-radius:2px}
+.f{background:var(--f)}.a{background:var(--a)}.c{background:var(--c)}
+.linhas{margin-top:12px;--rot:6.35rem}
+.meses,.linhas li{display:grid;grid-template-columns:var(--rot) 1fr;align-items:center}
+.meses span{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));font-size:.75rem;font-weight:700;line-height:1.3;text-align:center;color:var(--apoio)}
+.meses i{font-style:normal}
+.linhas b{font-size:.8125rem;font-weight:650;line-height:1.15;padding-right:6px}
+.linhas li span{position:relative;align-self:stretch;min-height:29px;background:repeating-linear-gradient(90deg,var(--linha) 0 1px,transparent 1px calc(100%/12));border-right:1px solid var(--linha)}
+.linhas li{border-top:1px solid var(--linha)}
+.linhas li i{position:absolute;top:calc(50% - 8px);height:16px;border-radius:2px}
+.linhas li i.m1,.linhas li i.m2{height:7.5px}.linhas li i.m2{top:calc(50% + .5px)}
+.trecho{display:grid;grid-template-columns:116px 1fr;gap:18px;align-items:center}
+.carta{position:relative;align-self:start;container-type:inline-size;aspect-ratio:2/3;background:#1A0508;border-radius:4px;overflow:hidden}
+.carta img{width:100%;height:100%}
+.carta span{position:absolute;inset:auto 8% 7%;text-align:center;color:#FFE9B5;font:900 1rem/1 var(--titulo);font-size:15cqw}
+.trecho q,.lida q{quotes:"“" "”"}
+.trecho q{display:block;font:800 1.4375rem/1.16 var(--titulo);letter-spacing:-.022em}
+.corte{font:500 .8em/1 var(--texto)}
+.periodo{display:inline-block;padding:4px 10px 5px;border-radius:4px;font-size:.9375rem;font-weight:750;line-height:1.35}
+.periodo.fav{background:var(--f);color:#fff}.periodo.cau{background:var(--c);color:#fff}.periodo.ate{background:var(--a);color:#270404}
+.trecho .periodo{margin-top:12px}
+
+/* 3 · uso */
+.usos{display:grid;gap:44px;margin-top:40px}
+.usos p+p{margin-top:12px}
+.usos .se{font:800 1.4375rem/1.18 var(--titulo);letter-spacing:-.022em}
+.usos+.nota{margin-top:40px}
+
+/* 4 · o que recebe */
+.vem{margin-top:52px}
+.vem>li{padding-block:44px;border-top:1px solid var(--linha)}
+.vem>li:last-child{padding-bottom:0}
+.vem h3{font-size:1.625rem}
+.vem h3+p{margin-top:12px}
+.vem p+p{margin-top:12px}
+.doze{margin-top:26px}
+.doze img{width:100%}
+.lida,.faixas{--apoio:#66403A;--linha:#E3CBA0;--realce:#B00D1B;color:var(--tinta);background:var(--papel);border-radius:8px}
+.lida{margin-top:30px;padding:18px 16px}
+.lida-t{display:grid;grid-template-columns:116px 1fr;gap:16px;align-items:center}
+.lida dl{display:grid;gap:14px}
+.lida-t dl{gap:10px}
+.lida-t+dl{margin-top:18px}
+.lida dt{font-size:.875rem;line-height:1.3;color:var(--apoio);font-weight:600}
+.lida dd{font-weight:600;line-height:1.4}
+.lida dd.n{font:800 1.875rem/1.05 var(--titulo);letter-spacing:-.03em}
+.lida figcaption{margin-top:18px;padding-top:14px;border-top:1px solid var(--linha)}
+.faixas{margin-top:26px}
+.faixas li{display:grid;grid-template-columns:8.6rem 1fr;gap:2px 12px;padding:15px 14px;border-top:1px solid var(--linha);line-height:1.35;font-weight:600}
+.faixas li:first-child{border-top:0}
+.faixas .periodo{justify-self:start;align-self:start;white-space:nowrap}
+.faixas small{display:block;font-size:.875rem;font-weight:500;color:var(--apoio)}
+.faixas+.nota{margin-top:14px}
+
+/* 5 · na prática */
+.pratica{display:grid;gap:32px}
+.pratica .nota{margin-top:14px}
+.mes{border:1px solid var(--linha);border-radius:6px;overflow:hidden;background:var(--papel);max-width:460px;box-shadow:0 14px 34px #5B240018}
+.mes caption{background:var(--verm);color:#fff;font:800 1.375rem/1 var(--titulo);letter-spacing:-.02em;padding:14px 14px 15px;text-align:left;border-radius:6px 6px 0 0}
+.mes{border-collapse:separate;border-spacing:3px;width:100%;table-layout:fixed}
+.mes th{font-size:.8125rem;font-weight:700;color:var(--apoio);padding:7px 0 3px}
+.mes td{height:42px;text-align:center;font-weight:700;border-radius:4px}
+.mes .cau{background:#F9D5CC;color:#8E0B16}
+.mes .fav{background:var(--f);color:#fff}
+.fases{display:grid;gap:12px}
+.fases li{padding:20px 18px 22px;border-radius:9px;color:#fff}
+.fases .cau{background:#A71220}.fases .fav{background:var(--f)}
+.fases small{display:block;font-size:.9375rem;font-weight:650;line-height:1.35}
+.fases h3{margin-top:4px}
+.fases p{margin-top:8px}
+.pratica .comprar{margin-top:32px}
+
+/* 6 · quem comprou */
+.falas{display:grid;gap:52px;margin-top:40px}
+.falas blockquote{font-size:1.25rem;font-weight:550;line-height:1.45}
+.falas figcaption{margin-top:14px;font-size:.9375rem;font-weight:700;color:var(--realce)}
+
+/* 7 · oferta */
+.oferta{display:grid;gap:56px;margin-top:40px}
+.inclui{--apoio:#F0D6C0;--realce:var(--ouro);color:var(--leite);border-radius:14px;padding:30px 20px 28px;background:radial-gradient(ellipse 110% 70% at 50% 12%,#A62217,#51070D 62%,#2B0407 100%);box-shadow:0 18px 44px #5B0A0038}
+.inclui .preco strong{font-size:calc(min(3.5rem,12.2vw)*var(--z1))}
+.inclui ul{display:grid;gap:13px;margin:26px 0 24px;padding-block:26px;border-block:1px solid #FFCE363D;line-height:1.4}
+.inclui li{padding-left:30px;position:relative}
+.inclui li::before{content:"";position:absolute;left:4px;top:.26em;width:7px;height:13px;border:solid var(--ouro);border-width:0 3px 3px 0;transform:rotate(42deg)}
+.datas{display:grid;gap:34px}
+.datas small{display:block;font-size:.9375rem;font-weight:750;line-height:1.35;color:var(--realce)}
+.datas h3{margin-top:3px}
+.datas p{margin-top:8px}
+.garantia{border:2px solid #D9A12A;border-radius:12px;background:var(--papel);padding:26px 20px 28px}
+.garantia p{margin-top:12px}
+.garantia a{color:var(--realce);font-weight:650}
+
+/* 8 · dúvidas e pedido */
+.perguntas{margin-top:36px;border-bottom:1px solid var(--linha)}
+.perguntas details{border-top:1px solid var(--linha)}
+.perguntas summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px;padding:18px 0;font-weight:750;font-size:1.0625rem;line-height:1.3;cursor:pointer;list-style:none}
+.perguntas summary::-webkit-details-marker{display:none}
+.perguntas summary::after{content:"+";flex:none;font:500 1.75rem/1 var(--texto);color:var(--realce)}
+.perguntas details[open] summary::after{content:"\2212"}
+.perguntas details p{max-width:38em;padding-bottom:24px}
+.perguntas details p+p{margin-top:-10px}
+.final{display:grid;gap:36px}
+.final img{width:100%;max-width:460px;aspect-ratio:4/3;object-fit:cover;object-position:50% 8%;border-radius:12px;border:1px solid #E3A95080}
+.final h2+p{margin-top:18px;max-width:34em}
+.final .comprar{margin-top:32px}
+
+.rodape{background:#170204;color:#F3DFD9;padding-block:36px max(40px,env(safe-area-inset-bottom));font-size:.9375rem}
+.rodape nav{display:flex;flex-wrap:wrap;gap:0 22px}
+.rodape a{display:inline-flex;align-items:center;min-height:44px;color:#fff}
+.rodape p{margin-top:12px;font-size:.875rem;line-height:1.45}
+.escura :focus-visible,.topo :focus-visible,.inclui :focus-visible,.rodape :focus-visible{outline-color:#fff}
+
+@media (max-width:599px) and (max-height:700px){
+  .topo{padding-top:14px}
+  .topo .sub{font-size:1rem;line-height:1.32;margin-top:8px}
+  .leque{width:clamp(150px,25svh,200px);margin-top:4px}
+  .topo .instrucao{margin-top:12px;font-size:.875rem;line-height:1.35;text-wrap:wrap}
+  .topo .selo{margin-top:6px}
+  .topo .comprar{margin-top:8px}
+  .topo .botao{min-height:56px;margin-top:11px}
+  .topo .preco small{margin-top:4px}
+}
+@media (max-width:379px) and (max-height:700px){
+  .topo{padding-top:9px}
+  .leque{width:130px}
+  .topo .comprar{margin-top:5px}
+}
+@media (max-width:359px){
+  .aviso .caixa{min-height:62px}
+  .topo{padding-top:11px}
+  .topo h1{margin-top:6px}
+  .topo .sub{font-size:.9375rem;line-height:1.3;margin-top:6px}
+  .leque{width:132px}
+  .preco small{font-size:.875rem}
+  .botao{font-size:1.0625rem;gap:8px;min-height:54px}
+  .linhas{--rot:5.5rem}
+  .linhas b,.legenda{font-size:.75rem}
+  .lida-t,.trecho{grid-template-columns:96px 1fr;gap:14px}
+}
+@media (min-width:600px){
+  .usos,.falas{grid-template-columns:1fr 1fr;gap:48px}
+  .linhas{--rot:9rem}
+  .linhas b{font-size:.875rem}
+  .trecho{grid-template-columns:150px 1fr;gap:24px}
+  .aviso .fim{font-size:1.0625rem}.aviso .dia{font-size:1.0625rem}
+}
+@media (min-width:900px){
+  body{font-size:1.125rem}
+  .aviso .caixa{justify-content:center;gap:28px;min-height:76px}
+  .aviso .fim{display:flex;align-items:center;gap:18px;font-size:1.1875rem}
+  .relogio b{font-size:2.125rem}.relogio span{min-width:4rem}
+  .topo{padding-block:clamp(26px,4.6vh,64px) clamp(48px,8vh,96px);text-align:left;background:radial-gradient(ellipse at 72% 48%,#AE2818 0%,#711018 29%,#36050A 60%,#220405 90%)}
+  .topo [data-aberto]{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;column-gap:24px;align-items:center}
+  .topo .texto{align-self:end}.topo .comprar{grid-area:2/1;align-self:start;margin-top:26px}
+  .topo .produto{grid-area:1/2/3/3;text-align:center}
+  .assinatura{justify-content:flex-start;font-size:.875rem;letter-spacing:.115em}
+  .topo h1{margin-top:16px;font-size:clamp(3.375rem,5vw,4.25rem)}
+  .topo .sub{margin:18px 0 0;font-size:1.1875rem;line-height:1.42;text-wrap:pretty}
+  .topo .botao,.topo .instrucao,.topo .fora{margin-inline:0}
+  .topo .botao{margin-top:20px}
+  .leque{width:min(100%,56svh,540px);margin:0 auto}
+  .topo .selo{margin-top:18px;font-size:.875rem}
+  .amostra{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);grid-template-rows:auto 1fr;gap:44px 64px;align-items:start}
+  .amostra>.ano{grid-area:1/2/3/3;padding:26px 28px 26px}
+  .linhas li span{min-height:42px}
+  .linhas li i{top:calc(50% - 11px);height:22px}.linhas li i.m1,.linhas li i.m2{height:10.5px}
+  .usos{gap:64px;margin-top:52px}
+  .vem{display:grid;grid-template-columns:repeat(3,1fr);gap:0 48px}.vem>.recebe{grid-column:1/4}
+  .vem>li{padding-block:60px}.vem>li:not(.recebe){padding-bottom:0}
+  .recebe{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:0 64px;align-items:center}
+  .lida,.faixas{margin-top:0}.lida{padding:26px}
+  .pratica{grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);grid-template-rows:auto 1fr;gap:36px 64px;align-items:start}
+  .pratica .mes{grid-area:1/1/3/2}
+  .fases{grid-template-columns:1fr 1fr}
+  .falas{gap:64px;margin-top:52px}
+  .oferta{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-rows:auto 1fr;gap:48px 64px;margin-top:56px;align-items:start}
+  .inclui{grid-area:1/1/3/2;padding:40px 36px}
+  .garantia{padding:30px 30px 32px}
+  .duvidas{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:64px}
+  .perguntas{margin-top:0}
+  .final{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:72px;align-items:center}
+  .final img{aspect-ratio:4/5;object-position:50% 20%}
+}
+/* letra ampliada pela pessoa: o que estava lado a lado desce uma linha */
+@container caixa (max-width:13em){
+  .faixas li{display:block}
+  .preco small span{white-space:normal}
+  .faixas .periodo{white-space:normal;margin-bottom:4px}
+  .meses,.linhas li{display:block}
+  .meses b{display:none}
+  .linhas li span{display:block}
+  .perguntas summary{gap:8px;font-size:1rem;overflow-wrap:anywhere}
+}
+@media print{.botao{border:1px solid}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></symbol></svg>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="aviso">
+  <div class="caixa" data-aberto>
+    <p class="fim"><span class="dia" id="dia">Últimos dias</span><span>Fecha 31/12 às 23h59</span></p>
+    <div class="relogio" role="timer" data-relogio><span><b data-horas-total>00</b><small>horas</small></span><span><b data-min>00</b><small>min</small></span><span><b data-seg>00</b><small>seg</small></span></div>
+  </div>
+  <div class="caixa" data-esgotado hidden><p class="so">As vagas desta edição acabaram</p></div>
+  <div class="caixa" data-encerrado hidden><p class="so">Pedidos encerrados</p></div>
+</header>
+<main id="conteudo">
+
+<section class="topo escura" id="inicio"><div class="caixa">
+  <div data-aberto>
+    <div class="texto">
+      <p class="assinatura"><b>2027 Revelado</b><i></i>Yuri dos Anjos</p>
+      <h1>Se deixar pra janeiro, <em>já era.</em></h1>
+      <p class="sub">Eu leio o seu mapa mês a mês e marco no calendário de 2027 quando vale pedir um aumento, mudar de emprego ou investir numa relação.</p>
+    </div>
+    <div class="produto">
+      <div class="leque" role="img" aria-label="O calendário de 2027 na tela do celular e quatro das doze cartas ilustradas. Amostra da leitura-piloto feita com o mapa de Donald Trump."><div class="c c1"><picture><source type="image/avif" srcset="assets/leque-01.avif"><img src="assets/leque-01.webp" width="360" height="540" alt="" fetchpriority="low" decoding="async"></picture></div><div class="c c4"><picture><source type="image/avif" srcset="assets/leque-05.avif"><img src="assets/leque-05.webp" width="360" height="540" alt="" fetchpriority="low" decoding="async"></picture></div><div class="c c2"><picture><source type="image/avif" srcset="assets/leque-02.avif"><img src="assets/leque-02.webp" width="360" height="540" alt="" fetchpriority="low" decoding="async"></picture></div><div class="c c3"><picture><source type="image/avif" srcset="assets/leque-04.avif"><img src="assets/leque-04.webp" width="360" height="540" alt="" fetchpriority="low" decoding="async"></picture></div><div class="tel"><picture><source type="image/avif" srcset="assets/celular.avif"><img src="assets/celular.webp" width="390" height="800" alt="" fetchpriority="low" decoding="async"></picture></div></div>
+      <p class="selo">12 cartas mensais <b>+</b> calendário pessoal</p>
+    </div>
+    <div class="comprar">
+      <p class="preco"><span class="vez">12x de</span> <strong>R$&nbsp;28,25</strong> <small>no cartão, já com juros, <span>ou R$&nbsp;297 à vista no Pix</span></small></p>
+      <a class="botao" data-pedir="b-topo" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+      <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p>
+    </div>
+  </div>
+  <div class="fora" data-esgotado hidden>
+    <p class="assinatura"><b>2027 Revelado</b><i></i>Yuri dos Anjos</p>
+    <h1>As vagas do 2027 Revelado <em>acabaram.</em></h1>
+    <p class="sub">Se abrir uma vaga, a equipe chama quem estiver na lista de espera.</p>
+    <a class="botao" data-pedir="b-espera" href="https://wa.me/5562999623961"><svg aria-hidden="true"><use href="#i-wa"/></svg>Entrar na lista de espera</a>
+    <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta.</p>
+  </div>
+  <div class="fora" data-encerrado hidden>
+    <p class="assinatura"><b>2027 Revelado</b><i></i>Yuri dos Anjos</p>
+    <h1>Os pedidos do 2027 Revelado foram <em>encerrados.</em></h1>
+    <p class="sub">O prazo terminou em 31 de dezembro de 2026, às 23h59 de Brasília. Se você já comprou, a equipe continua te atendendo pelo WhatsApp da compra.</p>
+    <p class="sub"><a data-link="atendimento" href="https://wa.me/5562999623961">Falar com a equipe</a></p>
+  </div>
+</div></section>
+
+<section id="amostra" data-aberto><div class="caixa amostra">
+  <div>
+    <h2>O seu ano inteiro <em>numa folha só</em></h2>
+    <p class="abre">Cada linha é uma área da sua vida. Verde é favorável pra agir, amarelo pede atenção e vermelho pede cautela.</p>
+  </div>
+      <div class="ano" role="img" aria-label="Amostra do calendário de 2027, de janeiro a dezembro, com sete áreas da vida. Em cada linha, faixas verdes marcam períodos favoráveis, amarelas pedem atenção e vermelhas pedem cautela.">
+        <div class="ano-t"><b>Calendário de 2027</b><ul class="legenda"><li><i class="f"></i>favorável</li><li><i class="a"></i>atenção</li><li><i class="c"></i>cautela</li></ul></div>
+        <div class="linhas">
+          <div class="meses"><b></b><span><i>J</i><i>F</i><i>M</i><i>A</i><i>M</i><i>J</i><i>J</i><i>A</i><i>S</i><i>O</i><i>N</i><i>D</i></span></div>
+          <ul>
+            <li><b>Dinheiro e trabalho</b><span><i class="c" style="left:1.1%;width:7.67%"></i><i class="f" style="left:15.89%;width:7.67%"></i><i class="c" style="left:23.56%;width:7.4%"></i><i class="c" style="left:30.96%;width:7.67%"></i><i class="f" style="left:38.63%;width:7.4%"></i><i class="c m1" style="left:46.03%;width:7.4%"></i><i class="f m2" style="left:49.59%;width:8.49%"></i><i class="f" style="left:60.82%;width:7.67%"></i><i class="c" style="left:68.49%;width:7.4%"></i><i class="c" style="left:75.89%;width:7.4%"></i><i class="c" style="left:83.29%;width:7.67%"></i><i class="f" style="left:90.96%;width:7.4%"></i></span></li>
+            <li><b>Vida amorosa</b><span><i class="f" style="left:8.49%;width:7.67%"></i><i class="f" style="left:60.82%;width:7.67%"></i><i class="f" style="left:90.96%;width:7.4%"></i></span></li>
+            <li><b>Casa e família</b><span><i class="a" style="left:53.42%;width:7.4%"></i><i class="c" style="left:98.36%;width:1.64%"></i></span></li>
+            <li><b>Saúde</b><span><i class="c" style="left:1.1%;width:7.67%"></i><i class="c" style="left:15.89%;width:7.67%"></i><i class="c" style="left:23.56%;width:7.4%"></i><i class="a" style="left:38.63%;width:7.4%"></i><i class="c" style="left:46.03%;width:7.4%"></i><i class="c" style="left:75.89%;width:7.4%"></i><i class="c" style="left:83.29%;width:7.67%"></i><i class="c" style="left:98.36%;width:1.64%"></i></span></li>
+            <li><b>Estudos e viagens</b><span><i class="f" style="left:60.82%;width:7.67%"></i></span></li>
+            <li><b>Amizades</b><span><i class="f" style="left:38.63%;width:7.4%"></i><i class="c m1" style="left:46.03%;width:7.4%"></i><i class="f m2" style="left:49.59%;width:8.49%"></i><i class="c" style="left:68.49%;width:7.4%"></i></span></li>
+            <li><b>Conflitos</b><span><i class="c" style="left:1.1%;width:7.67%"></i><i class="c" style="left:23.56%;width:7.4%"></i><i class="c" style="left:68.49%;width:7.4%"></i><i class="c" style="left:75.89%;width:7.4%"></i></span></li>
+          </ul>
+        </div>
+      </div>
+  <div>
+      <div class="trecho">
+        <div class="carta"><picture><source type="image/avif" srcset="assets/carta-maio-300.avif 300w, assets/carta-maio-560.avif 560w" sizes="(min-width:600px) 140px, 104px"><img src="assets/carta-maio-300.webp" srcset="assets/carta-maio-300.webp 300w, assets/carta-maio-560.webp 560w" sizes="(min-width:600px) 140px, 104px" width="300" height="450" alt="Carta do mês de maio: duas pessoas fecham um acordo com um aperto de mãos"></picture><span aria-hidden="true">Maio</span></div>
+        <div><q>No dia 22 abre a melhor janela de alianças do ano&nbsp;<span class="corte">[…]</span></q><p class="periodo fav">22/05 a 17/06</p></div>
+      </div>
+      <p class="nota" style="margin-top:20px">Amostra da leitura-piloto feita com o mapa de Donald Trump. As suas datas saem do seu mapa.</p>
+  </div>
+</div></section>
+
+<section class="creme2" id="uso" data-aberto><div class="caixa">
+  <h2>Saber em janeiro <em>muda o que você faz em março</em></h2>
+  <div class="usos">
+    <div>
+      <p class="se">Se março fosse um bom mês pra negociar salário, quando você começaria a mandar currículo?</p>
+      <p>Com a data na mão desde janeiro, dá tempo de procurar outras vagas e chegar na conversa sabendo quanto pedir.</p>
+    </div>
+    <div>
+      <p class="se">E se uma despesa pesada viesse logo depois da entrada do carro, o que mudaria na decisão de hoje?</p>
+      <p>Você poderia escolher uma parcela menor, guardar uma reserva ou deixar a compra pra outro mês.</p>
+    </div>
+  </div>
+  <p class="nota">São exemplos de uso. Os seus meses saem do seu mapa.</p>
+</div></section>
+
+<section class="escura" id="recebe" data-aberto><div class="caixa">
+  <h2>O que vem <em>na sua leitura</em></h2>
+  <p class="abre">Uma leitura individual, de janeiro a dezembro de 2027, feita por mim com a data, a hora e a cidade em que você nasceu.</p>
+  <ul class="vem">
+    <li class="recebe">
+      <div>
+        <h3>As 12 Cartas do Destino, uma por mês</h3>
+        <p>Cada carta traz a nota do mês, de 1 a 10, os assuntos em destaque, o que acontece, os períodos com data e o que fazer.</p>
+        <div class="doze"><picture><source type="image/avif" media="(min-width:600px)" srcset="assets/doze-cartas-larga.avif" width="1120" height="543"><source type="image/webp" media="(min-width:600px)" srcset="assets/doze-cartas-larga.webp" width="1120" height="543"><source type="image/avif" srcset="assets/doze-cartas-alta.avif"><img src="assets/doze-cartas-alta.webp" width="720" height="795" loading="lazy" alt="As doze cartas ilustradas, de janeiro a dezembro"></picture></div>
+      </div>
+      <figure class="lida" id="exemplo">
+        <div class="lida-t">
+          <div class="carta"><picture><source type="image/avif" srcset="assets/carta-agosto-300.avif 300w, assets/carta-agosto-560.avif 560w" sizes="112px"><img src="assets/carta-agosto-300.webp" srcset="assets/carta-agosto-300.webp 300w, assets/carta-agosto-560.webp 560w" sizes="112px" width="300" height="450" loading="lazy" alt="Carta do mês de agosto: uma mulher viaja de carro com a mala no teto"></picture><span aria-hidden="true">Agosto</span></div>
+          <dl>
+            <div><dt>Nota do mês</dt><dd class="n">7 de 10</dd></div>
+            <div><dt>Assuntos em destaque</dt><dd>Amor · Viagens</dd></div>
+            <div><dt>Período</dt><dd><span class="periodo fav">11/08 a 07/09</span></dd></div>
+          </dl>
+        </div>
+        <dl>
+          <div><dt>O que acontece</dt><dd><q>O respiro do ano. O cargo fica sem ataque, e o amor está limpo. Bom para descansar e para uma viagem que rende.</q></dd></div>
+          <div><dt>O que fazer</dt><dd><q>anunciar, viajar, descansar. É o mês de recuperar terreno antes de setembro.</q></dd></div>
+        </dl>
+        <figcaption class="nota">Carta de agosto da leitura-piloto feita com o mapa de Donald Trump.</figcaption>
+      </figure>
+    </li>
+    <li class="recebe">
+      <div>
+        <h3>O calendário do seu ano</h3>
+        <p>Cada período vem com o dia em que começa, o dia em que termina e o assunto.</p>
+      </div>
+      <div>
+        <ul class="faixas">
+          <li><span class="periodo fav">01/07 a 31/07</span><span>Dinheiro e amizades<small>Favorável</small></span></li>
+          <li><span class="periodo ate">15/07 a 10/08</span><span>Família<small>Atenção</small></span></li>
+          <li><span class="periodo fav">11/08 a 07/09</span><span>Trabalho, amor e viagens<small>Favorável</small></span></li>
+          <li><span class="periodo cau">08/09 a 04/10</span><span>Trabalho, amizades e conflitos<small>Cautela</small></span></li>
+        </ul>
+        <p class="nota">Trecho do calendário da leitura-piloto feita com o mapa de Donald Trump.</p>
+      </div>
+    </li>
+    <li id="areas">
+      <h3>As sete áreas da vida, com até cinco aprofundadas</h3>
+      <p><b>Dinheiro, trabalho e vocação</b> formam um capítulo aprofundado. <b>Vida amorosa</b> é o outro.</p>
+      <p>As outras cinco também entram, e você escolhe até três delas pra eu aprofundar: casa, família e filhos; saúde, energia e rotina; estudos, provas e viagens; amizades e parcerias; conflitos.</p>
+    </li>
+    <li>
+      <h3>O panorama do ano</h3>
+      <p>O tema do seu 2027, com as maiores oportunidades e os períodos mais apertados, pra você começar a leitura sabendo pra onde o ano vai.</p>
+    </li>
+    <li>
+      <h3>Tudo de uma vez, no celular ou no computador</h3>
+      <p>Os 12 meses chegam juntos. Você baixa em PDF e também lê no Placidus, pelo navegador. Sem mensalidade.</p>
+    </li>
+  </ul>
+</div></section>
+
+<section id="pratica" data-aberto><div class="caixa pratica">
+  <div class="pratica-t">
+    <h2>Nesta leitura, <em>maio vira no dia 22</em></h2>
+    <p class="nota">Exemplo com as datas da leitura-piloto feita com o mapa de Donald Trump.</p>
+    <p class="abre">Se este calendário fosse seu e você quisesse negociar o salário, eu te diria pra usar as três primeiras semanas de maio na preparação e deixar a conversa pra depois.</p>
+  </div>
+  <table class="mes">
+    <caption>Maio de 2027</caption>
+    <thead><tr><th scope="col" abbr="domingo">D</th><th scope="col" abbr="segunda">S</th><th scope="col" abbr="terça">T</th><th scope="col" abbr="quarta">Q</th><th scope="col" abbr="quinta">Q</th><th scope="col" abbr="sexta">S</th><th scope="col" abbr="sábado">S</th></tr></thead>
+    <tbody>
+      <tr><td></td><td></td><td></td><td></td><td></td><td></td><td class="cau">1</td></tr>
+      <tr><td class="cau">2</td><td class="cau">3</td><td class="cau">4</td><td class="cau">5</td><td class="cau">6</td><td class="cau">7</td><td class="cau">8</td></tr>
+      <tr><td class="cau">9</td><td class="cau">10</td><td class="cau">11</td><td class="cau">12</td><td class="cau">13</td><td class="cau">14</td><td class="cau">15</td></tr>
+      <tr><td class="cau">16</td><td class="cau">17</td><td class="cau">18</td><td class="cau">19</td><td class="cau">20</td><td class="cau">21</td><td class="fav">22</td></tr>
+      <tr><td class="fav">23</td><td class="fav">24</td><td class="fav">25</td><td class="fav">26</td><td class="fav">27</td><td class="fav">28</td><td class="fav">29</td></tr>
+      <tr><td class="fav">30</td><td class="fav">31</td><td></td><td></td><td></td><td></td><td></td></tr>
+    </tbody>
+  </table>
+  <div>
+    <ul class="fases">
+      <li class="cau"><small>Até 21 de maio</small><h3>Cautela no trabalho</h3><p>Junte os seus resultados, defina quanto vai pedir e escolha com quem falar.</p></li>
+      <li class="fav"><small>De 22 de maio a 17 de junho</small><h3>Fase favorável a acordos</h3><p>Marque a conversa e leve a proposta que você preparou.</p></li>
+    </ul>
+    <p class="nota">As suas datas dependem do seu mapa.</p>
+    <div class="comprar"><a class="botao" data-pedir="b-exemplo" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+        <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p></div>
+  </div>
+</div></section>
+
+<section class="escura" id="prova" data-aberto><div class="caixa">
+  <h2>Como foi pra quem comprou <em>o 2026 Revelado</em></h2>
+  <div class="falas">
+    <figure><blockquote>“Eu consegui me precaver desse problema e tomar a melhor decisão profissional para mim esse ano. Realmente foi um produto que valeu a pena cada centavo”</blockquote><figcaption>Cliente do 2026 Revelado</figcaption></figure>
+    <figure><blockquote>“As orientações dadas foram excelentes. […] o produto me ajudou a fazer um planejamento por etapas para eu conseguir executar as orientações e eu vejo que estou conseguindo fazer isso somente agora já no fim do ano”</blockquote><figcaption>Cliente do 2026 Revelado</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="planos" data-aberto><div class="caixa">
+  <h2>Você pede em dezembro <em>e recebe em janeiro</em></h2>
+  <div class="oferta">
+    <div class="inclui">
+      <p class="preco"><span class="vez">12x de</span> <strong>R$&nbsp;28,25</strong> <small>no cartão, já com juros, <span>ou R$&nbsp;297 à vista no Pix</span></small></p>
+      <ul>
+        <li>O panorama do seu 2027</li>
+        <li>As 12 Cartas do Destino, de janeiro a dezembro</li>
+        <li>As sete áreas da vida, com dinheiro, trabalho e vocação e vida amorosa aprofundados</li>
+        <li>Até três áreas à sua escolha pra aprofundar</li>
+        <li>O calendário com início, fim e assunto de cada período</li>
+        <li>A leitura inteira em PDF e no Placidus, sem mensalidade</li>
+      </ul>
+      <p class="prazo">Peça e pague até 31/12, às 23h59 de&nbsp;Brasília.</p>
+      <a class="botao" data-pedir="b-oferta" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+        <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p>
+    </div>
+    <ol class="datas">
+      <li><small>Até 31/12/2026, às 23h59 de Brasília</small><h3>Você pede e paga</h3><p>O pagamento confirma o pedido. Se as vagas acabarem antes, os pedidos fecham antes.</p></li>
+      <li><small>Depois do pagamento</small><h3>Você preenche o formulário</h3><p>Com a data, a hora e a cidade em que nasceu e o que você quer conquistar ou resolver em 2027.</p></li>
+      <li><small>A partir de 1º de janeiro de 2027</small><h3>A leitura fica pronta em até 15 dias corridos</h3><p>O prazo vale com o pagamento confirmado e o formulário completo. Se o formulário chegar em janeiro, ele conta do dia do envio. A equipe avisa pelo WhatsApp.</p></li>
+    </ol>
+    <div class="garantia" id="garantia">
+      <h3>Se a leitura não bater, eu devolvo os R$&nbsp;297</h3>
+      <p>Se ela não corresponder aos períodos analisados, você pede o dinheiro de volta <b>até 1º de dezembro de 2027, às 23h59 de Brasília.</b></p>
+      <p>É só chamar no WhatsApp da compra, informar seu nome ou o código do pedido e dizer quais meses, áreas ou trechos não bateram.</p>
+      <p><a href="../termos.html#garantia">Ver as condições completas da garantia</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section class="creme2" id="duvidas" data-aberto><div class="caixa duvidas">
+  <h2>Antes de pedir</h2>
+  <div class="perguntas">
+    <details><summary>Não sei direito a hora em que nasci. Posso pedir?</summary><p><a data-link="atendimento" href="https://wa.me/5562999623961">Fale com a equipe no WhatsApp</a> antes de pagar. A leitura é calculada com a hora do nascimento, e a equipe te diz como seguir no seu caso.</p></details>
+    <details><summary>O que eu preencho no formulário?</summary><p>A data, a hora e a cidade em que você nasceu, as áreas que quer aprofundar e o que quer conquistar ou resolver em 2027. Ele chega depois do pagamento.</p><p>Errou um dado? Avise antes de eu começar a leitura e a correção sai sem custo. Os 15 dias recomeçam.</p></details>
+    <details><summary>Como eu abro a leitura?</summary><p>A equipe te avisa pelo WhatsApp quando ela estiver pronta e manda as orientações de acesso. Os 12 meses já vêm liberados, em PDF e no Placidus, que abre no navegador do celular ou do computador.</p></details>
+    <details><summary>Como funciona o parcelamento?</summary><p>São 12x de R$&nbsp;28,25 no cartão. As parcelas já incluem juros, e o total aparece na tela antes de você confirmar o pagamento.</p></details>
+    <details><summary>A leitura garante emprego, dinheiro ou casamento?</summary><p>Não. Ela mostra tendências do seu ano, e quem decide é você. O capítulo de saúde fala de energia e rotina e não substitui médico.</p></details>
+    <details><summary>E se eu desistir da compra?</summary><p>Você tem 7 dias pra desistir e receber o valor de volta, como a lei manda nas compras pela internet. Esse direito vale à parte da garantia. <a data-link="termos" href="../termos.html">Ver as condições de compra</a></p></details>
+  </div>
+</div></section>
+
+<section class="escura" id="pedir" data-aberto><div class="caixa final">
+  <picture><source type="image/avif" srcset="assets/yuri-640.avif"><img src="assets/yuri-640.webp" width="640" height="640" loading="lazy" alt="Yuri dos Anjos"></picture>
+  <div>
+    <h2>Dia 31, às 23h59, <em>eu fecho os pedidos</em></h2>
+    <p>Em janeiro eu começo as leituras de quem pediu em dezembro. Se você já sabe o que quer resolver em 2027, me conta no formulário e eu procuro as datas no seu mapa.</p>
+    <div class="comprar">
+      <p class="preco"><span class="vez">12x de</span> <strong>R$&nbsp;28,25</strong> <small>no cartão, já com juros, <span>ou R$&nbsp;297 à vista no Pix</span></small></p>
+      <p class="prazo">Até 31/12/2026, no horário de Brasília, ou até acabarem as vagas.</p>
+      <a class="botao" data-pedir="b-fim" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+        <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer class="rodape"><div class="caixa">
+  <nav aria-label="Rodapé"><a data-link="atendimento" href="https://wa.me/5562999623961">Atendimento</a><a data-link="termos" href="../termos.html">Condições de compra</a><a href="../termos.html#garantia">Garantia</a><a data-link="privacidade" href="../termos.html#privacidade">Privacidade</a></nav>
+  <p>68.892.343 Yuri Alan Soares dos Anjos · CNPJ&nbsp;68.892.343/0001-41</p>
+</div></footer>
+
+<script src="../config.js"></script>
+<script>
+/* Mensagem curta e caminhos a partir de /b/. */
+(function () {
+  var C = window.REVELADO; if (!C) return;
+  C.pedido.mensagem = "Olá, Yuri! Quero comprar o 2027 Revelado por R$ 297. Pode me enviar o link de pagamento?";
+  C.links.termos = "../termos.html"; C.links.privacidade = "../termos.html#privacidade";
+  // prazo vencido: preço e links de pedido saem da página, mesmo com a aba aberta
+  document.addEventListener("revelado:estado", function (e) {
+    if (e.detail !== "encerrado") return;
+    document.querySelectorAll("[data-aberto],[data-esgotado]").forEach(function (n) { n.remove(); });
+    document.title = "2027 Revelado · Pedidos encerrados";
+  });
+})();
+</script>
+<script src="../nucleo.js"></script>
+<script>
+/* Etiqueta da faixa pelo dia em Brasília. */
+(function () {
+  var e = document.getElementById("dia"); if (!e || !window.REV) return;
+  function etiqueta() { var d = new Date(REV.agora() - 108e5).toISOString().slice(0, 10), n = { "2026-12-30": "Últimos 2 dias", "2026-12-31": "Último dia" }[d] || "Últimos dias"; if (e.textContent !== n) e.textContent = n; }
+  etiqueta(); setInterval(etiqueta, 1000);
+})();
+</script>
+</body>
+</html>
