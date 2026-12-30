@@ -22,7 +22,7 @@ function mola(o, k, alvo, w, dt, z = 1) { const v = "v_" + k; let n = Math.max(1
 
 /* ---------- dados ---------- */
 const D = await (await fetch("dados.json")).json(), M = D.meses, A = preparaAno(D);
-const OURO = [1, 0.62, 0.17], TOM = { a: [0.06, 0.70, 0.28], s: [0.80, 0.03, 0.04], t: OURO }, MELHOR_NOTA = Math.max(...M.map((m) => m.nota)), ESPECIAL = M.findIndex((m) => m.nota === MELHOR_NOTA), tomDe = (i) => (M[i].nota >= 7 ? "a" : M[i].nota >= 4 ? "t" : "s"), nvDe = (i) => (i === ESPECIAL && MELHOR_NOTA >= 7 ? 3 : "sta".indexOf(tomDe(i))), MES_DE = (i) => (nvDe(i) === 3 ? "O melhor mês do ano" : { a: "Mês de avançar", t: "Mês de atenção", s: "Mês de segurar" }[tomDe(i)]), metas = criaMetas({ D, A, data: curto, som, GRAVAR, abre: (h, img) => { est.volta = "ano"; return poeFicha(h, img); }, fecha: () => history.back() });
+const OURO = [1, 0.62, 0.17], TOM = { a: [0.06, 0.70, 0.28], s: [0.80, 0.03, 0.04], t: OURO }, MELHOR_NOTA = Math.max(...M.map((m) => m.nota)), ESPECIAL = M.findIndex((m) => m.nota === MELHOR_NOTA), tomDe = (i) => (M[i].nota >= 7 ? "a" : M[i].nota >= 4 ? "t" : "s"), nvDe = (i) => (i === ESPECIAL && MELHOR_NOTA >= 7 ? 3 : "sta".indexOf(tomDe(i))), MES_DE = (i) => (nvDe(i) === 3 ? "O melhor mês do ano" : { a: "Mês de oportunidade", t: "Mês de atenção", s: "Mês difícil" }[tomDe(i)]), metas = criaMetas({ D, A, data: curto, som, GRAVAR, abre: (h, img) => { est.volta = "ano"; return poeFicha(h, img); }, fecha: () => history.back() });
 
 const G = criaGL(tela);
 if (!G) { body.dataset.fase = "semgl"; $("#ano").hidden = false; montaAno(D, A, { abreMes: (i) => abreFicha("mes", i), abreFicha, voltar: () => {}, GRAVAR, metas }).chega(); $("#carga").remove(); throw new Error("sem WebGL 2: só a leitura"); }
@@ -226,7 +226,7 @@ $("#b-doze").onclick = () => { som.liga(); fase(est.fase === "mesa" ? "mao" : "m
 $("#b-som").onclick = (e) => { const l = som.alterna(); e.currentTarget.setAttribute("aria-pressed", l); e.currentTarget.setAttribute("aria-label", l ? "Som ligado" : "Som desligado"); };
 
 /* ---------- o mês aberto e as fichas de leitura ---------- */
-const VERBO = { a: "Avançar", t: "Atenção", s: "Segurar" }, SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], dias = (i) => new Date(Date.UTC(2027, i + 1, 0)).getUTCDate(), comeco = (i) => new Date(Date.UTC(2027, i, 1)).getUTCDay();
+const VERBO = { a: "Oportunidade", t: "Atenção", s: "Difícil" }, SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], dias = (i) => new Date(Date.UTC(2027, i + 1, 0)).getUTCDate(), comeco = (i) => new Date(Date.UTC(2027, i, 1)).getUTCDay();
 const dia = (t, i) => { const p = t.split("/"), m = +p[1] - 1; return p[2] || m > i ? dias(i) + 1 : m < i ? 0 : +p[0]; };
 function calMes(i) { // o mês em casas: a cor é do período que vale no dia; "atenção" que divide os dias vira o fio amarelo no pé
   const n = dias(i), P = M[i].periodos.map((p) => ({ t: p[0], a: Math.max(1, dia(p[1], i)), z: Math.min(n, dia(p[2], i)) })); let h = SEM.map((s) => `<span>${s}</span>`).join("");

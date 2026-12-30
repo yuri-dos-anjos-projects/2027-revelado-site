@@ -28,7 +28,7 @@
 .ficha{margin-top:16px;font-size:.9375rem;color:var(--bruma);line-height:1.4}.ficha p:first-child{display:none}
 .placar{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px;max-width:34rem}.placar li{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:9px;font-weight:650;font-size:.9375rem;line-height:1.15}
 .placar b{min-width:1.7em;padding:.14em .2em .22em;text-align:center;font:900 1.875rem/1 var(--titulo);color:#fff;background:var(--s);border-top:1px solid var(--sl)}.placar .a b{background:var(--a);border-color:var(--al)}.placar .t b{background:var(--t);border-color:var(--tl);color:var(--tinta)}.placar .zero{opacity:.55}
-.abre .meio{min-width:0}@media (max-width:430px) and (max-height:760px){.abre .meio{padding-top:calc(298px - 17.5svh)}}@media (max-width:400px){.placar li{grid-template-columns:1fr;justify-items:start;gap:7px}}
+.abre .meio{min-width:0}@media (max-width:430px) and (max-height:760px){.abre .meio{padding-top:calc(298px - 17.5svh)}}@media (max-width:560px){.placar li{grid-template-columns:1fr;justify-items:start;align-content:start;gap:7px}}
 
 /* os 365 dias */
 .s-roda{background:radial-gradient(90% 60% at 50% 42%,#4A0C14,transparent),var(--breu)}
