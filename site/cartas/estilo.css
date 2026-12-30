@@ -36,8 +36,8 @@ h2,h3{font-family:var(--titulo);font-weight:900;line-height:1.04;letter-spacing:
 #b-doze.cheio:not([aria-pressed=true]){height:32px;margin:0 6px;background:var(--ouro);border-top:1px solid var(--ourol);color:var(--tinta)}
 #b-som svg{width:22px;height:22px;stroke-width:1.7}#b-som .off,#b-som[aria-pressed=false] .on{display:none}#b-som[aria-pressed=false] .off{display:block}
 body:not([data-aberto]) #logo,body:not([data-aberto]) #b-doze,body:not([data-aberto]) #b-ano{opacity:0;visibility:hidden;transform:translateY(-6px)}
-#baixo{position:absolute;inset:auto 0 0;padding:0 12px calc(10px + var(--pe));height:calc(178px + var(--pe));display:flex;flex-direction:column;align-items:center;justify-content:flex-end;pointer-events:none;transition:opacity .3s}
-#fala{flex:1;width:100%;max-width:40rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;line-height:1.28}
+#baixo{position:absolute;inset:auto 0 0;padding:0 12px calc(10px + var(--pe));height:calc(202px + var(--pe));display:flex;flex-direction:column;align-items:center;justify-content:flex-end;pointer-events:none;transition:opacity .3s}
+#fala{flex:1;width:100%;padding-bottom:7px;max-width:40rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;text-align:center;line-height:1.28}
 #fala.chega>*{animation:sobe .42s var(--solta) backwards}#fala.chega>*+*{animation-delay:.07s}
 @keyframes sobe{from{opacity:0;transform:translateY(8px)}}
 #fala .nome{font:900 1.875rem/1 var(--titulo);color:var(--o1)}
@@ -105,7 +105,7 @@ body[data-fase=mesa] #baixo{height:auto;padding-bottom:calc(22px + var(--pe))}bo
 body[data-fase=semgl] #palco{display:none}
 
 @media (hover:hover) and (pointer:fine){#topo button:hover{color:var(--o1)}#trilho button:hover span{transform:translateY(-4px)}}
-@media (max-height:700px) and (max-width:700px){#baixo{height:calc(162px + var(--pe))}#fala .frase{font-size:1rem}}
+@media (max-height:700px) and (max-width:700px){#baixo{height:calc(186px + var(--pe))}#fala .frase{font-size:1rem}}
 @media (min-width:900px) and (min-height:560px){
   #topo{height:72px;padding:0 24px}#logo img{width:112px}#topo button{padding:0 14px;font-size:1.0625rem}
   #baixo{height:202px;padding-bottom:16px}#fala .nome{font-size:2.5rem}#fala .frase{font-size:1.3125rem;max-width:44rem}#fala .dica{font-size:1.0625rem}#trilho{max-width:39rem}#trilho span{width:32px}#trilho small{font-size:.8125rem}
