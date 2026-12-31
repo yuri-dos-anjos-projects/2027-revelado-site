@@ -78,11 +78,26 @@ section{padding-block:clamp(88px,11.5vw,148px)}
 .preco small{display:block;margin-top:7px;font-size:.9375rem;line-height:1.35;color:var(--apoio)}
 .preco small span{white-space:nowrap}
 .prazo{margin-top:12px;font-weight:700;line-height:1.35;color:var(--realce)}
-.botao{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;min-height:60px;margin-top:18px;padding:13px 12px;border-radius:9px;background:linear-gradient(#FFDB47,#FFC516);box-shadow:0 4px 0 #BD7000,0 10px 22px #30000440;color:#290900;font-weight:800;font-size:1.1875rem;line-height:1.2;letter-spacing:-.015em;text-align:center;text-decoration:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.botao:hover{background:#FFE06A}
-.botao:active{box-shadow:0 1px 0 #BD7000;transform:translateY(3px)}
-.botao svg{flex:none;width:1.4em;height:1.4em;fill:currentColor}
-.instrucao{max-width:460px;margin-top:16px;font-size:.9375rem;line-height:1.4;color:var(--apoio)}
+.botao{--bt:url(data:image/webp;base64,UklGRp4HAABXRUJQVlA4TJEHAAAve8ApEA0wcts2Elzn5vz/w92c2ecW0f8JAAAS1ugBkCghSUuMOPRxiCJ4B6kk7E1KZfp0d6qTSvLa+gvL/6kvaRFhI6noTewHYeG1YTBwG0myq3QIP//IMDEx10RrcVufABi3bSOJM3u+Biph+q9tsTWwaRtJkK9+EssfVSAMgC/6PwF4PYLykhn2gYJYBkQYe6Nogc6ZICy22BtF0TUDiBExBucYI4ZhIsYIIpjWb6XRBqydKkSoEqlOn2rUwl8ngK2pT50AAjUAQjVG6HJ2pQAgNNbOEUANRijX/jsHIIS5EACAwhQhPyAEIIy9ZUCY2TZ5E4tRvIH9C7DhfcgnDICPw+cdmPSiFwnlCHAcSQ5O3+vuebFeUGvSBtIL0gHNp+ZrzxLSCS1t0Fpr2YiYLqC6Jyr3DXRFE13de3NQbNt6npzzqfRQVR0CuPbNgFnimUV6FHE0FUXH8aP+C7e2bdXK3O/n/nENrRrK/wVA6MRnK0jbgMmUH+cQJEkK29y6zugMssFk2UOOHkCIDcHZnVXPxAjKA5sRbnvD/fA4YyvOXuGK7c3up55gHA7F2ctcsZMQDMCdIYqsrUzbNt+DsTC1LGav8+rhUJi95sl9/rMOavU9mLvb/EhLceVXy8n9/CHK3ccaB04xtQOFEo996RHjWkSwuBca9m3bxjWIZVnYqp1YYg+98eA75djz55WOZwd1XAOiXJsNz2zq2Ydh5dhzFyWKRI1p4K0Hg5gXTOxQUCVLsESPYYUWPUzDP9/xxyOF2PlDLuxjObAxwCjFoFpEsMRvz9RSyldqXTgopT9sJA3yRkLB3Sf9e4goh9Ov1lLn09oj92KwtewgR4KCO4cf55S1hri7/AhJMXIsqs6+iIjFyjIW9zD9fXJrB6faZBq6MJdlmalFGUsPH0An8oDDUpqLGEhfZ3fVopMeYkiWiKjfLd5ZiajaBKqSWc9ga9J7srA0i2893t6umR1PHugLGxONjdoRc5nWGVarwtBt2eF4cu+t7ZZdnz5icb/77FtOOBS0fo7ozt1nX9z9ePrg+uwBgaYSntos3J2pr5YfCErGtTou72P21G2lS4qZ9ZVd2GP3i0t3o9bKYmXjWq3JHj0cd/QreTk7+Zj4chl/fgcl5tkKx1GtP77jhzV3dKu3TkREYTr7fB3uDiD8Q3VMaRSOknXIcCSvKE9A8LSCd5akMpi60rmZnwGpY1AeFNSwB2SYLXEgdZtDHXgab8SQvOIgVmWYUuows1AAsUn9bhUVxWFGOdD5lEQZCRBr0rkZi+xqcAKtSlPDFGB4RXWLsoYFkuvl99LzCRqXh86nimtQvCL4tMkJwILEK5HGgwJceJhObI7GK6a7BuVELZdhLhgQqnDMkAPBAelE7EgrEGWQWk1KlQNauKnrZyUKLUyUzqeLdB2g5QXTzk4htZoLPsV0bGX51NgwEOh8KukkYJyiE1XHghJ2k9VUKouOQNJqbKHmv57Z6MQOy5YsgM084JyuE5N8CE4ynIo9B2Cn80pXAnD9DGkTil5qqk4kCbRmru5vxQIbDjPfIPf1NjHnOkMOxAHJdUZWJ1aYHFRtNuGGJ7NNuUwVKLyi60S20HRDy+hEtH1cFn1fb4HVDW5GFIvBQavGxgLHaTqfrpBuM7O1bwbJaYd8rr8Chj0gOS2kVJUgA8SIUK9XcAg4TtPWEXA0aguSVzpIFxQKbCgzAPFXkdSi/JgJiVd6KR66M8D9zDbB8ko1o2BoYe+NQhoPTqDtrblsFqY94ayjilMviTkirzSTDpFXplB4BSr/TQ/YgNMNa29cQnCaohsmqGtjqSOKCBTdkOldfnrVzkBxSrOT49f9RCHq4wapGyhkL4HWA9q5m+7OAJRAzIY9kMKRXT+JOEUMY+61HEQtV/JAwNx/YhYyH8LSx2L9VBxUuKbxSTlRoPHKZFYNEjdElZDCtULxinhTxGVEibA0SF6ZhVbDDLs40QSX/w5cP4lAWz8pqGzicLwSqiNZ0cxVvRQNKdyy+vgUcT8zQkkIkfKCWeQFmHlgPt2vUPnvkg68UwJNN5yhFN2gb3PAOQqQuaDqwhTdAKeX9LzAoPOCCWlfrzPkOgaZF3j+rwpy/ayYeYEIUwZkPsSUdJDhG2K+/y+bNcD9Dgqr5JUV8TL0rPzuHXDfvp0MG3ufn+CAfaUgnz4/iTvmdcccCHvvhvduQtWoLBERL76+ST4PJyIKbxAhNPiLrxGR6lQmdvioOYPGLB83tJa40G8wMLXCpZL6v9jJTXQ+aY5e/3mS2VW/fQFOk5s3N8Ll//7L7c0CG+T70zj0GNi5tYR8cGx3WNw9oZFBQ0ChVOeW2NISDGea9bYlJadBQ0qiQReI0m7rUSif2MSMMbePaYU20HoRMfDWKNEZ1hHz3CS/lMsnrQ0sU0gg+OXWJUWKYnd3H/yZ9Dva3LKskh4fXiJ1SY82XD6mIyIe5diXx3x5hHr2cdeio1w+5RA9fLReL1VCVf3mDeMaFFjsSqQtxmcqpeYBPfay/5QUjzqUZUd8SsosduKBjTJP2AwY7/2+sj3ae78VpdkXf2c+/z+zT3v/p6w4tw0yAwA=);--btf:url(data:image/webp;base64,UklGRsoAAABXRUJQVlA4TL4AAAAvAMApAM1FRP9jQZBtU3/aQfwOAyEQSPKnHGGE/gfkOlNNBFxFku0qQ2EBkSjISIxmKL6YIRw8sIptW8Tar4AQQrz+DfgzQhDhImrbRs69x+b44zkdisURHJZHG2/rQdCu5gLA8T6nq/R8eryFhPpxkfLjsARrxWthWGFicJEfF6nmS0BcmooUk8YLCiQSVEBBATGZMCgLsMgsCCrGqYICBQVJ5P/BIEGNBxRUoIKYDyi33X0HAOvzQ8D5n8s3) 14px 50%/4px 100% no-repeat border-box,url(data:image/webp;base64,UklGRsoAAABXRUJQVlA4TL4AAAAvAMApAM1FRP9jQZBtU3/aQfwOAyEQSPKnHGGE/gfkOlNNBFxFku0qQ2EBkSjISIxmKL6YIRw8sIptW8Tar4AQQrz+DfgzQhDhImrbRs69x+b44zkdisURHJZHG2/rQdCu5gLA8T6nq/R8eryFhPpxkfLjsARrxWthWGFicJEfF6nmS0BcmooUk8YLCiQSVEBBATGZMCgLsMgsCCrGqYICBQVJ5P/BIEGNBxRUoIKYDyi33X0HAOvzQ8D5n8s3) calc(100% - 14px) 50%/4px 100% no-repeat border-box,url(data:image/webp;base64,UklGRkwAAABXRUJQVlA4TEAAAAAvAEAFAM1FRP9jEYUY+f5HoKhtI4Y/y0PRdeN3HAykbRNWj/fv5AKCIstdD4JJmmo7pm5CAB8hgGF1drbebW4A) 50%/calc(100% - 12px) calc(100% - 12px) no-repeat border-box;--halo:url(data:image/webp;base64,UklGRiQFAABXRUJQVlA4TBcFAAAvX8AXEH+iqG0byPxRlkp/OwgMygAKCEpEZJM2ZE7aO1AGgKH8eKMrYAwFbdtIMX/a9x+BiJiAxoajwzAxnNVs7OOQJEmSFElq5i7mmf8/NMMjEoZ2bx4R/Wfktm0kx0HcLMac5hHSbNta28ajCNSK0GwxSxazDO38p/M+xaXn/9+L6D8jSZKisARDzXIDdcYX7P6HYp8RqGy/5eq+YKAgh2j8bxC5zYovEomzYzQSR6UzfnsyIn5alhEV9TtDRO1AFGSCMv14gaBplyBKKt2x/K4q0E6PygpMrbCjb29m6FOSpkAU0qigo3bvEg+S8AHu7jjSooi00lY3V35PI0gSVi1hy8zErvK5gq/svtz9reLl7rIKtlewgWY2IwnKsQO3FVmrqEg4hQYsRFkmUcm9zGo23hrROCmjcI4izlKJqiLMOvbkQLInO8KoIog05kASPEMq1XZyO/qkYnQ57VoUgWAZaKFABiWJahgnnxdyhSA5Tz4OIIC8F2BCGmrgNHNZN//wTwj3zddl5jRQixSmVZU0EjbeGFkLX1yUvnWRc2HNwNvCQFEfqJIMM0M3+IAERJRkhatcIyLOFS5LIgAQIExoWswD9szs+nFaSEBUbbPlO77nO77lpKkAFsI09p1FVXKglnTOy481SIzsD3Q8LTodaM8ACOsfy6yJO8mIV7kIuW6CKCvadge6s26QSUQG8TOodltNkUVhWwPlIFKS4KpeXXoqpattQDrrpmU75BKRQ9wy9TMIG41BRWldHYswpbpU3QtukED3x7Nh2o7r+UFIRNz3XMc2jfNxDxAYzKSlyyGhmC6q1w3TskEeTrppu14QRnHCU55wisLAc21TPx0WY1umoVMt0yTprWsV6ts7eCja7nA2LMcLoji9ZDkveM7pksZR4DmWcT7sNAUc3t9gqaQkP813qOLImCgvp+uHSZrlZVVTw4mqMs/SJPTd5ZBFhoKhFHimwaoPuYGerG5h2m4QpVlR1k1HPRF1xOuyyNIocG0YW1VeIDl56JIFnI/AJGWzPxmWF8RpXtZtP4zTTER8HPq2LvM0DjzLOO03igRoxLGJlH8SvsFl+lh/ATvqlhvEl7xqumGab3f+4HdO8zR0TZVf4sC19COgr/XHJCahWCAZ/yddHLZhLoiMmY4PctX243x7rL71B81j31Yg+o7JkCgs1LB88fi/ya432O7De7EathemGczpev+5etLpfp1gZGno2cZigW3f1OqZC/UWQX82gWVl00+3x6/V006P29Q3ZQbIPINaXGwL4fWW61WQ1O1Rt70oLepuvLIZ43Xs6iKNPFs/blVJWOX4/coHuHbqfTIcWKtmmO+/nSTd56GpYHGM07dtB6Z5wJ9G243herEHfV530+2Jh3lwm7o6B/ViC85j1+KvIxFHPyHeFUyYt2750aVoh/mx+qP+oKEtLpFv6eC8VFRvRGA61Ka4gjez7sbb6g87jR0zBmcWFBaLQTZZVCdI8qqf7n/a7hNVeRI4LCgYlsBFYwacTCdM8vrvWp0noWOeFm3WuGSjMwFRh/nPGw0Q9GnrfgzwbzCbvFIg/Oca9b2E/V7F/lx4kefaizyXX+O9Av97EeL3Ovzvpa/wXo3/u+AVvmvwf5ch/65E/12M/rsef17iNfIq+PNC6PNa+PNy6POK+POi6PO66PPS+PPq6OsC+Osa2Osy+OtK2Oti6Ot66OuS6OuqyOvC2OvaL1GXRwtw/xfxHxQEAA==);--onda:url(data:image/webp;base64,UklGRpoAAABXRUJQVlA4TI4AAAAvX8AXEAkFbdtIahP+qO8/AhH9VxAQACLOBDKosmWubSb7F50BdXoDFraNJCma/JM+7+7hmL3dCHZcMmmb1O78/yPItun9ec43AgEKlpflJgD0hrsdlCD/xSfY7QON5PdI2nfmgm4neiijl0iJk/iAx0lTcvzfAzJGLAuLkfnF3KIHFr1JI0rV76nKl5oy);
+  position:relative;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:460px;min-height:64px;margin-top:22px;border:solid transparent;border-width:9px 18px;border-image:var(--bt) 24 48 fill/8px 16px;background:var(--btf);color:#fff;font-weight:760;font-size:1.25rem;line-height:1.1;letter-spacing:-.012em;text-align:center;text-decoration:none;text-shadow:0 1px 2px #02301A;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+/* o mesmo botão da página atual: gema verde no fio de ouro. À vista (.pulsa), o brilho respira, uma onda sai e um reflexo atravessa; só transform e opacity */
+.botao::before,.botao::after{content:"";position:absolute;z-index:-1;pointer-events:none}
+.botao::before{inset:-39px -48px;border:36.67px solid transparent;border-image:var(--halo) 44/36.67px;opacity:.72}
+.botao::after{inset:-11px -20px;border:10px solid transparent;border-image:var(--onda) 20/10px;opacity:0}
+.brilho{position:absolute;z-index:-1;inset:-5px -14px;overflow:hidden;border-radius:5px;pointer-events:none;background:url(data:image/webp;base64,UklGRkoAAABXRUJQVlA4TD4AAAAvAcAXELmM6H9IFLVtA4X8sF8Isv80jcIUKWzbSDmG/YfFf0lomrBk845YhRDSz2LwBcg6+EK7QmUx+HKOEQ==) 0 0/100% 100%}
+.brilho::before{content:"";position:absolute;top:0;bottom:0;left:0;width:46%;background:url(data:image/webp;base64,UklGRnQAAABXRUJQVlA4TGgAAAAvX0AAEAmBbLLnzx1DRP9Tt4uI/ocBadtG8v5LH3v2PB32mVcYSZJxfCP/RK0E9rpxA0PhEJFRhwDBxUQbBg4ABIWFGzzCGtxgYSBgEAAPFwcLEyN0tFYYYWINGyfc4Q2/AuADwgf8BQ==) 0 0/100% 100%;transform:translateX(-125%) skewX(-22deg)}
+.pulsa.botao::before{animation:pulso 2.6s infinite cubic-bezier(.4,0,.3,1)}
+.pulsa.botao::after{animation:onda 2.6s infinite cubic-bezier(.15,.6,.4,1)}
+.pulsa .brilho::before{animation:brilho 2.6s infinite cubic-bezier(.35,.2,.6,.85)}
+@keyframes pulso{0%,70%,100%{opacity:.5}16%{opacity:1}}
+@keyframes onda{0%,6%{opacity:0;transform:scale(1)}12%{opacity:.95}55%,100%{opacity:0;transform:scale(1.055,1.3)}}
+@keyframes brilho{0%,30%{transform:translateX(-125%) skewX(-22deg)}74%,100%{transform:translateX(245%) skewX(-22deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+.botao svg{flex:none;width:1.25em;height:1.25em;fill:currentColor}
+.botao:active{transform:scale(.975)}
+@media (hover:hover) and (pointer:fine){.botao:hover{filter:brightness(1.12)}}
+main{overflow:hidden;overflow:clip}   /* o brilho do botão passa da margem no celular */
+.instrucao{max-width:460px;margin-top:22px;font-size:.9375rem;line-height:1.4;color:var(--apoio)}
 
 /* 1 · topo */
 .topo{padding-block:20px 60px;background:radial-gradient(ellipse 120% 62% at 50% 44%,#A62217,#51070D 54%,#220305 92%);text-align:center}
@@ -102,8 +117,8 @@ section{padding-block:clamp(88px,11.5vw,148px)}
 .topo .selo{margin-top:9px;font-size:min(.8125rem,3.2vw);line-height:1.3;font-weight:750;letter-spacing:.05em;text-transform:uppercase;color:#FFE6BD}
 .topo .selo b{color:var(--ouro);padding:0 .2em}
 .topo .comprar{margin-top:12px}
-.topo .botao{margin:14px auto 0}
-.topo .instrucao{margin:15px auto 0;text-wrap:balance}
+.topo .botao{margin:20px auto 0}
+.topo .instrucao{margin:20px auto 0;text-wrap:balance}
 .topo .fora{padding-block:44px 56px;max-width:36em;margin:0 auto}
 
 /* 2 · a folha do ano */
@@ -193,6 +208,7 @@ section{padding-block:clamp(88px,11.5vw,148px)}
 /* 7 · oferta */
 .oferta{display:grid;gap:56px;margin-top:40px}
 .inclui{--apoio:#F0D6C0;--realce:var(--ouro);color:var(--leite);border-radius:14px;padding:30px 20px 28px;background:radial-gradient(ellipse 110% 70% at 50% 12%,#A62217,#51070D 62%,#2B0407 100%);box-shadow:0 18px 44px #5B0A0038}
+.inclui .botao{font-size:min(1.25rem,4.7vw)}
 .inclui .preco strong{font-size:calc(min(3.5rem,12.2vw)*var(--z1))}
 .inclui ul{display:grid;gap:13px;margin:26px 0 24px;padding-block:26px;border-block:1px solid #FFCE363D;line-height:1.4}
 .inclui li{padding-left:30px;position:relative}
@@ -248,6 +264,7 @@ section{padding-block:clamp(88px,11.5vw,148px)}
   .leque{width:132px}
   .preco small{font-size:.875rem}
   .botao{font-size:1.0625rem;gap:8px;min-height:54px}
+  .inclui{padding-inline:12px}
   .linhas{--rot:5.5rem}
   .linhas b,.legenda{font-size:.75rem}
   .lida-t,.trecho{grid-template-columns:96px 1fr;gap:14px}
@@ -335,7 +352,7 @@ section{padding-block:clamp(88px,11.5vw,148px)}
     </div>
     <div class="comprar">
       <p class="preco"><span class="vez">12x de</span> <strong>R$&nbsp;28,25</strong> <small>no cartão, já com juros, <span>ou R$&nbsp;297 à vista no Pix</span></small></p>
-      <a class="botao" data-pedir="b-topo" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+      <a class="botao" data-pedir="b-topo" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><i class="brilho" aria-hidden="true"></i><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero meu 2027 Revelado</a>
       <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p>
     </div>
   </div>
@@ -343,7 +360,7 @@ section{padding-block:clamp(88px,11.5vw,148px)}
     <p class="assinatura"><b>2027 Revelado</b><i></i>Yuri dos Anjos</p>
     <h1>As vagas do 2027 Revelado <em>acabaram.</em></h1>
     <p class="sub">Se abrir uma vaga, a equipe chama quem estiver na lista de espera.</p>
-    <a class="botao" data-pedir="b-espera" href="https://wa.me/5562999623961"><svg aria-hidden="true"><use href="#i-wa"/></svg>Entrar na lista de espera</a>
+    <a class="botao" data-pedir="b-espera" href="https://wa.me/5562999623961"><i class="brilho" aria-hidden="true"></i><svg aria-hidden="true"><use href="#i-wa"/></svg>Entrar na lista de espera</a>
     <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta.</p>
   </div>
   <div class="fora" data-encerrado hidden>
@@ -479,7 +496,7 @@ section{padding-block:clamp(88px,11.5vw,148px)}
       <li class="fav"><small>De 22 de maio a 17 de junho</small><h3>Fase favorável a acordos</h3><p>Marque a conversa e leve a proposta que você preparou.</p></li>
     </ul>
     <p class="nota">As suas datas dependem do seu mapa.</p>
-    <div class="comprar"><a class="botao" data-pedir="b-exemplo" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+    <div class="comprar"><a class="botao" data-pedir="b-exemplo" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><i class="brilho" aria-hidden="true"></i><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero meu 2027 Revelado</a>
         <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p></div>
   </div>
 </div></section>
@@ -506,7 +523,7 @@ section{padding-block:clamp(88px,11.5vw,148px)}
         <li>A leitura inteira em PDF e no Placidus, sem mensalidade</li>
       </ul>
       <p class="prazo">Peça e pague até 31/12, às 23h59 de&nbsp;Brasília.</p>
-      <a class="botao" data-pedir="b-oferta" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+      <a class="botao" data-pedir="b-oferta" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><i class="brilho" aria-hidden="true"></i><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero meu 2027 Revelado</a>
         <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p>
     </div>
     <ol class="datas">
@@ -543,7 +560,7 @@ section{padding-block:clamp(88px,11.5vw,148px)}
     <div class="comprar">
       <p class="preco"><span class="vez">12x de</span> <strong>R$&nbsp;28,25</strong> <small>no cartão, já com juros, <span>ou R$&nbsp;297 à vista no Pix</span></small></p>
       <p class="prazo">Até 31/12/2026, no horário de Brasília, ou até acabarem as vagas.</p>
-      <a class="botao" data-pedir="b-fim" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero o link pelo WhatsApp</a>
+      <a class="botao" data-pedir="b-fim" href="https://wa.me/5562999623961?text=Ol%C3%A1%2C%20Yuri%21%20Quero%20comprar%20o%202027%20Revelado%20por%20R%24%20297.%20Pode%20me%20enviar%20o%20link%20de%20pagamento%3F"><i class="brilho" aria-hidden="true"></i><svg aria-hidden="true"><use href="#i-wa"/></svg>Quero meu 2027 Revelado</a>
         <p class="instrucao">Quando o WhatsApp abrir, envie a mensagem pronta. A equipe vai te mandar o link de pagamento.</p>
     </div>
   </div>
@@ -577,6 +594,12 @@ section{padding-block:clamp(88px,11.5vw,148px)}
   var e = document.getElementById("dia"); if (!e || !window.REV) return;
   function etiqueta() { var d = new Date(REV.agora() - 108e5).toISOString().slice(0, 10), n = { "2026-12-30": "Últimos 2 dias", "2026-12-31": "Último dia" }[d] || "Últimos dias"; if (e.textContent !== n) e.textContent = n; }
   etiqueta(); setInterval(etiqueta, 1000);
+})();
+/* O botão de pedir só pulsa enquanto está à vista. */
+(function () {
+  if (!window.IntersectionObserver) return;
+  var o = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle("pulsa", e.isIntersecting); }); });
+  document.querySelectorAll(".botao").forEach(function (b) { o.observe(b); });
 })();
 </script>
 </body>
