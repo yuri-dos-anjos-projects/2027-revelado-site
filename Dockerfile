@@ -7,6 +7,7 @@ FROM nginx:1.27-alpine
 
 RUN rm -rf /usr/share/nginx/html/*
 COPY site/ /usr/share/nginx/html/
+COPY super-audios/ /usr/share/nginx/html/super-audios/
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 # Travas: sem WhatsApp comercial ou com arquivo que não pode sair, não publica.
