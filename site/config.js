@@ -1,5 +1,5 @@
 window.REVELADO = {
-  vagas: { total: 72, vendidas: 38, atualizadoEm: "27/12/2026" },
+  vagas: { total: 82, vendidas: 73, atualizadoEm: "31/12/2026" },
   prazos: {
     encerramento: "2027-01-01T00:00:00-03:00",
     pedidosTexto: "31/12/2026, às 23h59, horário de Brasília"
